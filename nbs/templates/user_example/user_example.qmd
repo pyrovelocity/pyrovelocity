@@ -108,7 +108,7 @@ If you are running on a local or remote Jupyter server outside of Google Colab, 
 
 
 ```bash
-pip install pyrovelocity[workflows] @ git+https://github.com/pinellolab/pyrovelocity.git@beta
+pip install pyrovelocity[workflows] @ git+https://github.com/pyrovelocity/pyrovelocity.git@beta
 ```
 
 or a recent release from PyPI
@@ -156,7 +156,7 @@ If you need to edit the **version number**, please see the argument passed to `i
 
 ### Install library
 
-This first stage will download and install [pyrovelocity](https://github.com/pinellolab/pyrovelocity). This usually takes less than **4 minutes**. The runtime will then automatically restart. After this you can execute "Run all" to complete installation or proceed linearly below if you have added additional content you do not want to run all at once.
+This first stage will download and install [pyrovelocity](https://github.com/pyrovelocity/pyrovelocity). This usually takes less than **4 minutes**. The runtime will then automatically restart. After this you can execute "Run all" to complete installation or proceed linearly below if you have added additional content you do not want to run all at once.
 
 #### Define functions to manage installation of python libraries
 
@@ -202,7 +202,7 @@ def setup_pyrovelocity():
             sys.exit()
     else:
         print("Installing pyrovelocity...")
-        install_package("pyrovelocity[workflows] @ git+https://github.com/pinellolab/pyrovelocity.git@beta")
+        install_package("pyrovelocity[workflows] @ git+https://github.com/pyrovelocity/pyrovelocity.git@beta")
         try:
             import pyrovelocity
 
@@ -251,7 +251,7 @@ if IN_COLAB:
 print(pyrovelocity.__version__)
 ```
 
-Please refer to the [docs](https://pinellolab.github.io/pyrovelocity) for tutorials and usage information.
+Please refer to the [docs](https://pyrovelocity.github.io/pyrovelocity) for tutorials and usage information.
 
 In case there is an issue with `pyrovelocity` installation, the above output should be analogous to that shown below for the pyro package.
 
@@ -686,7 +686,7 @@ with SuppressOutput():
 
 See @nte-suppressoutput if you need to know what `SuppressOutput` is doing.
 
-The best place to review the approach to generating the above plots is in [the source code for the `pyrovelocity.tasks.summarize` module](https://github.com/pinellolab/pyrovelocity/tree/beta/src/pyrovelocity/tasks/summarize.py) or in the [docs](https://github.io/pinellolab/pyrovelocity). Additional links are shown in the help below.
+The best place to review the approach to generating the above plots is in [the source code for the `pyrovelocity.tasks.summarize` module](https://github.com/pyrovelocity/pyrovelocity/tree/beta/src/pyrovelocity/tasks/summarize.py) or in the [docs](https://github.io/pyrovelocity/pyrovelocity). Additional links are shown in the help below.
 
 ```{python}
 #| label: print-pyrovelocity-docstring-2
@@ -865,7 +865,7 @@ display(Image(filename=f"{dataset_summary_2.data_model_reports.path}/shared_time
 
 ## Summary
 
-In this notebook we have demonstrated how to install pyrovelocity and execute a comprehensive workflow to perform a probabilistic analysis of RNA velocity for a single-cell transcriptomics data set in a Jupyter notebook. We default to data downsampled in this case by about a factor of 10 to allow for swift execution to illustrate the analysis workflow. In particular, we have shown how to download data, preprocess it, train a model, postprocess the results, and summarize the data with a compendium of plots. We have also shown how to experiment with the data and posterior samples to generate new plots, and how to train, postprocess, and summarize the results for an alternative model. This information should be sufficient to see how to get started applying pyrovelocity to your own data. We will discuss approaches to model comparison, criticism, and selection in a separate notebook. Please do not hesitate to reach out in [the discussions board on github](https://github.com/pinellolab/pyrovelocity/discussions) if you run into any problems using the library.
+In this notebook we have demonstrated how to install pyrovelocity and execute a comprehensive workflow to perform a probabilistic analysis of RNA velocity for a single-cell transcriptomics data set in a Jupyter notebook. We default to data downsampled in this case by about a factor of 10 to allow for swift execution to illustrate the analysis workflow. In particular, we have shown how to download data, preprocess it, train a model, postprocess the results, and summarize the data with a compendium of plots. We have also shown how to experiment with the data and posterior samples to generate new plots, and how to train, postprocess, and summarize the results for an alternative model. This information should be sufficient to see how to get started applying pyrovelocity to your own data. We will discuss approaches to model comparison, criticism, and selection in a separate notebook. Please do not hesitate to reach out in [the discussions board on github](https://github.com/pyrovelocity/pyrovelocity/discussions) if you run into any problems using the library.
 
 See
 

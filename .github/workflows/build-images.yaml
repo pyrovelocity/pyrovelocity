@@ -37,7 +37,7 @@ env:
   ARGO_NAMESPACE: argo
   ARGO_VERSION: v3.5.1
   CONTAINER_REGISTRY_URL1: ${{ secrets.GCP_ARTIFACT_REGISTRY_PATH }}
-  CONTAINER_REGISTRY_URL2: "ghcr.io/pinellolab"
+  CONTAINER_REGISTRY_URL2: "ghcr.io/pyrovelocity"
 
 defaults:
   run:
@@ -49,7 +49,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: pinellolab-runners
+    runs-on: pyrovelocity-runners
     steps:
       - name: Setup Runner for Argo
         run: |

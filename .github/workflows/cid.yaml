@@ -286,7 +286,7 @@ jobs:
 
   test-nix:
     runs-on: ubuntu-latest
-    # runs-on: pinellolab-runners
+    # runs-on: pyrovelocity-runners
     needs: [set-variables, config-workflows]
     if: ${{ needs.set-variables.outputs.skip_ci != 'true' && needs.set-variables.outputs.skip_tests != 'true' }}
 
@@ -438,10 +438,10 @@ jobs:
   release:
     runs-on: ubuntu-latest
     needs: [test-python, test-nix, test-bazel]
-    if: ${{ github.repository_owner == 'pinellolab' && github.event_name == 'push' }}
+    if: ${{ github.repository_owner == 'pyrovelocity' && github.event_name == 'push' }}
     environment:
       name: release
-      url: https://github.com/pinellolab/pyrovelocity/releases/tag/${{ steps.semanticrelease.outputs.git-tag }}
+      url: https://github.com/pyrovelocity/pyrovelocity/releases/tag/${{ steps.semanticrelease.outputs.git-tag }}
     permissions:
       contents: write
     outputs:

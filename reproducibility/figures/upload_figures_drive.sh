@@ -29,7 +29,7 @@
 set -euxo pipefail
 
 # Variables
-github_username="pinellolab"
+github_username="pyrovelocity"
 github_repo="pyrovelocity"
 gdrive_name="pyrovelocitydrive"
 prefix_path="pyrovelocity/figures"

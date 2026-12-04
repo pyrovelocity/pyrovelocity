@@ -7,7 +7,7 @@ authors = ["pyrovelocity team"]
 license = "AGPL-3.0-only"
 readme = "README.md"
 homepage = "https://docs.pyrovelocity.net"
-repository = "https://github.com/pinellolab/pyrovelocity"
+repository = "https://github.com/pyrovelocity/pyrovelocity"
 documentation = "https://docs.pyrovelocity.net"
 classifiers = [
   "Development Status :: 3 - Alpha",
@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [tool.poetry.urls]
-Changelog = "https://github.com/pinellolab/pyrovelocity/releases"
+Changelog = "https://github.com/pyrovelocity/pyrovelocity/releases"
 
 [tool.poetry.dependencies]
 python = ">=3.11, <3.13"

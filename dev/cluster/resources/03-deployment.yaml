@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: pyrovelocitydev
-          image: ghcr.io/pinellolab/pyrovelocitydev # kpt-set: ${skaffold_image}
+          image: ghcr.io/pyrovelocity/pyrovelocitydev # kpt-set: ${skaffold_image}
           imagePullPolicy: Always
           command:
             - /bin/sh

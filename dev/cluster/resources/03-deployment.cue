@@ -22,7 +22,7 @@ deployment: pyrovelocity: {
 			spec: {
 				containers: [{
 					name:            "pyrovelocitydev"
-					image:           "ghcr.io/pinellolab/pyrovelocitydev"
+					image:           "ghcr.io/pyrovelocity/pyrovelocitydev"
 					imagePullPolicy: "Always"
 					command: [
 						"/bin/sh",

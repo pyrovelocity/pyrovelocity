@@ -1,6 +1,6 @@
 # Reproduce Figure 2 with model 1
 
-After installation of [pyrovelocity](https://github.com/pinellolab/pyrovelocity), run the three scripts in order:
+After installation of [pyrovelocity](https://github.com/pyrovelocity/pyrovelocity), run the three scripts in order:
 
 1st script is used to generate intermediate model results for pancreas data,
 

@@ -21,7 +21,7 @@ profiles:
 # the dockerConfig block can be removed.
 # build:
 #   artifacts:
-#   - image: ghcr.io/pinellolab/pyrovelocity-gpu
+#   - image: ghcr.io/pyrovelocity/pyrovelocity-gpu
 #     kaniko:
 #       dockerfile: containers/gpu.Dockerfile
 #       cache:

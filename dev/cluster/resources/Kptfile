@@ -15,4 +15,4 @@ pipeline:
   mutators:
     - image: gcr.io/kpt-fn/apply-setters:v0.2
       configMap:
-        skaffold_image: ghcr.io/pinellolab/pyrovelocitydev:491-workflows
+        skaffold_image: ghcr.io/pyrovelocity/pyrovelocitydev:491-workflows

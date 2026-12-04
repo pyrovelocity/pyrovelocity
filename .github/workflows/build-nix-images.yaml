@@ -75,7 +75,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: pinellolab-runners
+    runs-on: pyrovelocity-runners
     steps:
       # - name: Cache argo CLI
       #   uses: actions/cache@0c45773b623bea8c8e75f6c82b208c3cf94ea4f9 # ratchet:actions/cache@v4

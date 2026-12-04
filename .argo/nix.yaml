@@ -10,7 +10,7 @@ spec:
       - name: appName
         value: pyrovelocity
       - name: gitUrlNoProtocol
-        value: github.com/pinellolab
+        value: github.com/pyrovelocity
       - name: images
       - name: version
       - name: branch

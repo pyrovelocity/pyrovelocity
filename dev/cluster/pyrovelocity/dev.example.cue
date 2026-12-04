@@ -2,7 +2,7 @@
 values: {
 	replicas: 1
 	image: {
-		repository: "ghcr.io/pinellolab/pyrovelocitydev"
+		repository: "ghcr.io/pyrovelocity/pyrovelocitydev"
 		digest:     ""
 		tag:        "beta"
 	}

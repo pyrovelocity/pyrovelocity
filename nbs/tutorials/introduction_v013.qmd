@@ -13,7 +13,7 @@
 <!-- ![Velocity workflow comparison](docs/source/readme_figure1.png) -->
 <div style="display: flex; flex-direction: column; align-items: center;">
 <img
-    src="https://raw.githubusercontent.com/pinellolab/pyrovelocity/master/docs/source/readme_figure1.png"
+    src="https://raw.githubusercontent.com/pyrovelocity/pyrovelocity/master/docs/source/readme_figure1.png"
     alt="Velocity workflow comparison"
     style="width: 700px; max-width: 100%; height: auto;"
     role="img">
@@ -32,7 +32,7 @@ This provides a zero install demonstration of the supported development environm
 ### Development
 
 We currently support installation and usage in a linux 64-bit development environment with access to a GPU.
-An [IaC](https://en.wikipedia.org/wiki/Infrastructure_as_code) setup that works with [GCP](https://registry.terraform.io/providers/hashicorp/google/latest/docs) is documented in [reproducibility/environment/README.md](https://github.com/pinellolab/pyrovelocity/blob/main/reproducibility/environment/README.md).
+An [IaC](https://en.wikipedia.org/wiki/Infrastructure_as_code) setup that works with [GCP](https://registry.terraform.io/providers/hashicorp/google/latest/docs) is documented in [reproducibility/environment/README.md](https://github.com/pyrovelocity/pyrovelocity/blob/main/reproducibility/environment/README.md).
 Before proceeding to setup a minimal development environment, please fork this repository and clone a copy of your fork to your development machine. Unless otherwise mentioned, all commands assume your current working directory is the root of your local copy of your fork of this repository.
 
 Please install mambaforge according to the instructions provided in [conda-forge/miniforge](https://github.com/conda-forge/miniforge#install).
@@ -260,11 +260,11 @@ biology underlying these cells.
 **Vector field with uncertainty**
 
 <!-- ![PBMC vector field uncertainty](docs/source/readme_figure2.png) -->
-<!-- <img src="https://raw.githubusercontent.com/pinellolab/pyrovelocity/main/docs/source/readme_figure2.png" alt="PBMC vector field uncertainty"> -->
+<!-- <img src="https://raw.githubusercontent.com/pyrovelocity/pyrovelocity/main/docs/source/readme_figure2.png" alt="PBMC vector field uncertainty"> -->
 
 <div style="display: flex; flex-direction: column; align-items: center;">
 <img
-    src="https://raw.githubusercontent.com/pinellolab/pyrovelocity/main/docs/source/readme_figure2.png"
+    src="https://raw.githubusercontent.com/pyrovelocity/pyrovelocity/main/docs/source/readme_figure2.png"
     alt="PBMC vector field uncertainty"
     style="width: 700px; max-width: 100%; height: auto;"
     role="img">
@@ -280,7 +280,7 @@ Rayleigh test of posterior samples vector field, the title shows the
 expected false discovery rate using a 5% threshold.
 
 The full example can be reproduced using the
-[PBMC](https://github.com/pinellolab/pyrovelocity/blob/master/docs/source/notebooks/pbmc.ipynb)
+[PBMC](https://github.com/pyrovelocity/pyrovelocity/blob/master/docs/source/notebooks/pbmc.ipynb)
 Jupyter notebook.
 
 ### Pyro-Velocity applied to a pancreas development dataset
@@ -302,10 +302,10 @@ Delta, and Epsilon cells.
 **Vector field with uncertainty**
 
 <!-- ![Pancreas vector field uncertainty](docs/source/readme_figure3.png) -->
-<!-- <img src="https://raw.githubusercontent.com/pinellolab/pyrovelocity/main/docs/source/readme_figure3.png" alt="Pancreas vector field uncertainty"> -->
+<!-- <img src="https://raw.githubusercontent.com/pyrovelocity/pyrovelocity/main/docs/source/readme_figure3.png" alt="Pancreas vector field uncertainty"> -->
 <div style="display: flex; flex-direction: column; align-items: center;">
 <img
-    src="https://raw.githubusercontent.com/pinellolab/pyrovelocity/main/docs/source/readme_figure3.png"
+    src="https://raw.githubusercontent.com/pyrovelocity/pyrovelocity/main/docs/source/readme_figure3.png"
     alt="Pancreas vector field uncertainty"
     style="width: 700px; max-width: 100%; height: auto;"
     role="img">
@@ -317,10 +317,10 @@ as in the example above.
 **Shared time with uncertainty**
 
 <!-- ![Pancreas shared time uncertainty](docs/source/readme_figure4.png) -->
-<!-- <img src="https://raw.githubusercontent.com/pinellolab/pyrovelocity/master/docs/source/readme_figure4.png" alt="Pancreas vector field uncertainty"> -->
+<!-- <img src="https://raw.githubusercontent.com/pyrovelocity/pyrovelocity/master/docs/source/readme_figure4.png" alt="Pancreas vector field uncertainty"> -->
 <div style="display: flex; flex-direction: column; align-items: center;">
 <img
-    src="https://raw.githubusercontent.com/pinellolab/pyrovelocity/master/docs/source/readme_figure4.png"
+    src="https://raw.githubusercontent.com/pyrovelocity/pyrovelocity/master/docs/source/readme_figure4.png"
     alt="Pancreas vector field uncertainty"
     style="width: 700px; max-width: 100%; height: auto;"
     role="img">
@@ -342,10 +342,10 @@ genes using Pearson\'s correlation between denoised spliced expression
 and the posterior mean of the recovered shared time across cells.
 
 <!-- ![Pancreas Volcano plot for gene selection](docs/source/readme_figure6.png) -->
-<!-- <img src="https://raw.githubusercontent.com/pinellolab/pyrovelocity/main/docs/source/readme_figure6.png" alt="Pancreas Volcano plot for gene selection"> -->
+<!-- <img src="https://raw.githubusercontent.com/pyrovelocity/pyrovelocity/main/docs/source/readme_figure6.png" alt="Pancreas Volcano plot for gene selection"> -->
 <div style="display: flex; flex-direction: column; align-items: center;">
 <img
-    src="https://raw.githubusercontent.com/pinellolab/pyrovelocity/main/docs/source/readme_figure6.png"
+    src="https://raw.githubusercontent.com/pyrovelocity/pyrovelocity/main/docs/source/readme_figure6.png"
     alt="Pancreas Volcano plot for gene selection"
     style="width: 700px; max-width: 100%; height: auto;"
     role="img">
@@ -356,17 +356,17 @@ dynamic, using phase portraits, rainbow plots, and UMAP rendering of
 denoised splicing gene expression across cells.
 
 <!-- ![Pancreas vector field uncertainty](docs/source/readme_figure7.png) -->
-<!-- <img src="https://raw.githubusercontent.com/pinellolab/pyrovelocity/main/docs/source/readme_figure7.png" alt="Pancreas vector field uncertainty"> -->
+<!-- <img src="https://raw.githubusercontent.com/pyrovelocity/pyrovelocity/main/docs/source/readme_figure7.png" alt="Pancreas vector field uncertainty"> -->
 <div style="display: flex; flex-direction: column; align-items: center;">
 <img
-    src="https://raw.githubusercontent.com/pinellolab/pyrovelocity/main/docs/source/readme_figure7.png"
+    src="https://raw.githubusercontent.com/pyrovelocity/pyrovelocity/main/docs/source/readme_figure7.png"
     alt="Pancreas vector field uncertainty"
     style="width: 700px; max-width: 100%; height: auto;"
     role="img">
 </div>
 
 The full example can be reproduced using the
-[Pancreas](https://github.com/pinellolab/pyrovelocity/blob/master/docs/source/notebooks/pancreas.ipynb)
+[Pancreas](https://github.com/pyrovelocity/pyrovelocity/blob/master/docs/source/notebooks/pancreas.ipynb)
 jupyter notebook.
 
 ### Pyro-Velocity applied to the LARRY dataset
@@ -384,10 +384,10 @@ Below we show the main output generated by Pyro-Velocity analysis.
 **Vector field with uncertainty**
 
 <!-- ![LARRY vector field uncertainty](docs/source/readme_figure8.png) -->
-<!-- <img src="https://raw.githubusercontent.com/pinellolab/pyrovelocity/main/docs/source/readme_figure8.png" alt="LARRY vector field uncertainty"> -->
+<!-- <img src="https://raw.githubusercontent.com/pyrovelocity/pyrovelocity/main/docs/source/readme_figure8.png" alt="LARRY vector field uncertainty"> -->
 <div style="display: flex; flex-direction: column; align-items: center;">
 <img
-    src="https://raw.githubusercontent.com/pinellolab/pyrovelocity/main/docs/source/readme_figure8.png"
+    src="https://raw.githubusercontent.com/pyrovelocity/pyrovelocity/main/docs/source/readme_figure8.png"
     alt="LARRY vector field uncertainty"
     style="width: 700px; max-width: 100%; height: auto;"
     role="img">
@@ -410,10 +410,10 @@ state-of-the-art method specifically designed for predicting fate
 potency based on LARRY data.
 
 <!-- ![Pancreas shared time uncertainty](docs/source/readme_figure9.png) -->
-<!-- <img src="https://raw.githubusercontent.com/pinellolab/pyrovelocity/main/docs/source/readme_figure9.png" alt="Pancreas shared time uncertainty"> -->
+<!-- <img src="https://raw.githubusercontent.com/pyrovelocity/pyrovelocity/main/docs/source/readme_figure9.png" alt="Pancreas shared time uncertainty"> -->
 <div style="display: flex; flex-direction: column; align-items: center;">
 <img
-    src="https://raw.githubusercontent.com/pinellolab/pyrovelocity/main/docs/source/readme_figure9.png"
+    src="https://raw.githubusercontent.com/pyrovelocity/pyrovelocity/main/docs/source/readme_figure9.png"
     alt="Pancreas shared time uncertainty"
     style="width: 700px; max-width: 100%; height: auto;"
     role="img">
@@ -427,12 +427,12 @@ derived from Cospar, the right figure shows the standard deviation
 across posterior samples of shared time.
 
 The full example can be reproduced using the
-[LARRY](https://github.com/pinellolab/pyrovelocity/blob/main/docs/source/notebooks/larry.ipynb)
+[LARRY](https://github.com/pyrovelocity/pyrovelocity/blob/main/docs/source/notebooks/larry.ipynb)
 jupyter notebook.
 
 # Troubleshooting
 
-If you are having an issue using pyrovelocity, please feel free to [start a discussion](https://github.com/pinellolab/pyrovelocity/discussions)
-or [file an issue](https://github.com/pinellolab/pyrovelocity/issues) containing a [MRE](https://en.wikipedia.org/wiki/Minimal_reproducible_example).
+If you are having an issue using pyrovelocity, please feel free to [start a discussion](https://github.com/pyrovelocity/pyrovelocity/discussions)
+or [file an issue](https://github.com/pyrovelocity/pyrovelocity/issues) containing a [MRE](https://en.wikipedia.org/wiki/Minimal_reproducible_example).
 
-Also see [contributing](https://github.com/pinellolab/pyrovelocity/blob/main/docs/contributing.md).
+Also see [contributing](https://github.com/pyrovelocity/pyrovelocity/blob/main/docs/contributing.md).

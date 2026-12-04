@@ -1,6 +1,6 @@
 # Reproduce Figure 3 with model 2 for multi-fate cells and model 1 for uni-fate cells
 
-After installation of [pyrovelocity](https://github.com/pinellolab/pyrovelocity), run the three scripts in order:
+After installation of [pyrovelocity](https://github.com/pyrovelocity/pyrovelocity), run the three scripts in order:
 
 First, install cospar,
 

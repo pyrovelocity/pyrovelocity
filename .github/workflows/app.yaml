@@ -49,7 +49,7 @@ jobs:
           if [[ "${{ inputs.deploy }}" == "true" ]] || \
             [[ "${{ github.event_name }}" == "push" && \
                 "${{ github.ref }}" == "refs/heads/${{ github.event.repository.default_branch }}" && \
-                "${{ github.repository_owner }}" == "pinellolab" ]]; then
+                "${{ github.repository_owner }}" == "pyrovelocity" ]]; then
             DEPLOY_FLAG=true
           fi
           echo "deploy_flag will be set to: $DEPLOY_FLAG"

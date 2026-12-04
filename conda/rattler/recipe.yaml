@@ -152,12 +152,12 @@ about:
     dynamics from multimodal single-cell sequencing data.
 
     - docs: [https://docs.pyrovelocity.net](https://docs.pyrovelocity.net)
-    - source: [https://github.com/pinellolab/pyrovelocity](https://github.com/pinellolab/pyrovelocity)
+    - source: [https://github.com/pyrovelocity/pyrovelocity](https://github.com/pyrovelocity/pyrovelocity)
 
     PyPI: [https://pypi.org/project/pyrovelocity](https://pypi.org/project/pyrovelocity)
 
-  homepage: https://github.com/pinellolab/pyrovelocity
-  repository: https://github.com/pinellolab/pyrovelocity
+  homepage: https://github.com/pyrovelocity/pyrovelocity
+  repository: https://github.com/pyrovelocity/pyrovelocity
   documentation: https://docs.pyrovelocity.net
 
 extra:

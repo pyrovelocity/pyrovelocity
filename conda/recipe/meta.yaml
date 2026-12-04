@@ -43,7 +43,7 @@ requirements:
     - jupyterlab
 
 about:
-  home: https://github.com/pinellolab/pyrovelocity
+  home: https://github.com/pyrovelocity/pyrovelocity
   license: Affero GPL V3
   license_family: GPL
   summary: Probabilistic RNA velocity for cell fate uncertainty estimation

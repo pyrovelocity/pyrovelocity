@@ -219,7 +219,7 @@ display(Image(filename=f"gene_selection_rainbow_plot.pdf.png"))
 ```
 
 Of course, you can generate any plot of interest relevant to the loaded data.
-See the [plots package source](https://github.com/pinellolab/pyrovelocity/tree/main/src/pyrovelocity/plots), [plots API reference](../../reference/plots.qmd), and the guide for the [workflow summarization task](https://github.com/pinellolab/pyrovelocity/blob/main/src/pyrovelocity/tasks/summarize.py) for ideas regarding built-in or custom plots.
+See the [plots package source](https://github.com/pyrovelocity/pyrovelocity/tree/main/src/pyrovelocity/plots), [plots API reference](../../reference/plots.qmd), and the guide for the [workflow summarization task](https://github.com/pyrovelocity/pyrovelocity/blob/main/src/pyrovelocity/tasks/summarize.py) for ideas regarding built-in or custom plots.
 
 ### Save data files
 

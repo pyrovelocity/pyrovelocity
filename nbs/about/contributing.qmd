@@ -28,7 +28,7 @@ See
 
 ### Report Bugs
 
-Report bugs at <https://github.com/pinellolab/pyrovelocity/issues>.
+Report bugs at <https://github.com/pyrovelocity/pyrovelocity/issues>.
 
 If you are reporting a bug, please fill out the provided template including:
 
@@ -49,7 +49,7 @@ the issue.
 
 If you would like to add or contribute to refining the documentation, 
 please create an issue and submit a pull request with modifications to the
-[documentation site](https://github.com/pinellolab/pyrovelocity/tree/main/nbs), 
+[documentation site](https://github.com/pyrovelocity/pyrovelocity/tree/main/nbs), 
 docstrings and doctests, or adding illustrative pytest tests.
 We attempt to loosely follow the [diataxis](https://diataxis.fr/) recommendations 
 for structuring technical documentation.
@@ -57,7 +57,7 @@ for structuring technical documentation.
 
 ### Submit Feedback
 
-The best way to send feedback is to file an issue at <https://github.com/pinellolab/pyrovelocity/issues>.
+The best way to send feedback is to file an issue at <https://github.com/pyrovelocity/pyrovelocity/issues>.
 
 If you are proposing a feature:
 
@@ -73,7 +73,7 @@ If you are proposing a feature:
 The following is a rough guide to setting up `pyrovelocity` for local development.
 Please do not hesitate to reach out if you need help setting up a development environment.
 
-1. Fork the [pyrovelocity](https://github.com/pinellolab/pyrovelocity)
+1. Fork the [pyrovelocity](https://github.com/pyrovelocity/pyrovelocity)
    repository on GitHub.
 
 1. Clone your fork locally:
@@ -144,8 +144,8 @@ please see [this video for a brief introduction to nix flakes](https://youtu.be/
 One of the reasons you might be interested is that the instructions above only cover python dependencies.
 We use the [nix](https://github.com/NixOS/nix) package manager with a [nix flake](https://nix.dev/concepts/flakes) to manage both system 
 dependencies and python dependencies together in a reproducible manner.
-This requires referencing the lock files in [flake.lock](https://github.com/pinellolab/pyrovelocity/blob/main/flake.lock)
-and [poetry.lock](https://github.com/pinellolab/pyrovelocity/blob/main/poetry.lock) with the bridge provided by 
+This requires referencing the lock files in [flake.lock](https://github.com/pyrovelocity/pyrovelocity/blob/main/flake.lock)
+and [poetry.lock](https://github.com/pyrovelocity/pyrovelocity/blob/main/poetry.lock) with the bridge provided by 
 [poetry2nix](https://github.com/nix-community/poetry2nix).
 At present there isn't really another python package management system with a sufficiently
 detailed lock file to ensure that the python dependencies are reproducibly installable in concert with
@@ -156,7 +156,7 @@ Taken together, this is why we currently use poetry to manage python dependencie
 Before proceeding ensure you have deactivated any virtual 
 environments created with python-ecosystem tools.
 The nix flake integrates with [direnv](https://github.com/direnv/direnv) and provides a
-[nix development shell](https://github.com/pinellolab/pyrovelocity/blob/v0.2.0/flake.nix#L185) 
+[nix development shell](https://github.com/pyrovelocity/pyrovelocity/blob/v0.2.0/flake.nix#L185) 
 that can be activated with 
 
 ```bash
@@ -188,7 +188,7 @@ It only supports linux x86-64, but can be run via rosetta emulation on macOS.
 For example if you have a tool that provides a container runtime like nerdctl, podman, or docker installed
 
 ```bash
-docker run --rm -it --entrypoint bash --platform=linux/amd64 ghcr.io/pinellolab/pyrovelocity:latest
+docker run --rm -it --entrypoint bash --platform=linux/amd64 ghcr.io/pyrovelocity/pyrovelocity:latest
 ```
 
 ### Cloud
@@ -208,5 +208,5 @@ Before you submit a pull request, check that it meets these guidelines:
    [doctests](https://docs.python.org/3/library/doctest.html).
 1. If the pull request adds or significantly modifies functionality, the relevant
    [Google-style docstrings](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html)
-   and [docs](https://github.com/pinellolab/pyrovelocity/tree/main/nbs) should likely be updated.
+   and [docs](https://github.com/pyrovelocity/pyrovelocity/tree/main/nbs) should likely be updated.
 1. The pull request should pass the CI execution for the primary supported python version (currently Python 3.10).

@@ -12,7 +12,7 @@ You can contribute in many ways:
 
 ### Report Bugs
 
-Report bugs at <https://github.com/pinellolab/pyrovelocity/issues>.
+Report bugs at <https://github.com/pyrovelocity/pyrovelocity/issues>.
 
 If you are reporting a bug, please fill out the provided template including:
 
@@ -38,7 +38,7 @@ articles, and such.
 
 ### Submit Feedback
 
-The best way to send feedback is to file an issue at <https://github.com/pinellolab/pyrovelocity/issues>.
+The best way to send feedback is to file an issue at <https://github.com/pyrovelocity/pyrovelocity/issues>.
 
 If you are proposing a feature:
 
@@ -51,7 +51,7 @@ If you are proposing a feature:
 
 ### Cloud
 
-See the [reproducibility/environment](https://github.com/pinellolab/pyrovelocity/tree/main/reproducibility/environment) folder and associated README.md.
+See the [reproducibility/environment](https://github.com/pyrovelocity/pyrovelocity/tree/main/reproducibility/environment) folder and associated README.md.
 
 ### Local
 

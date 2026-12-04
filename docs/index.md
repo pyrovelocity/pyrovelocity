@@ -31,7 +31,7 @@ api/index.md
 contributing.md
 authors.md
 history.md
-GitHub <https://github.com/pinellolab/pyrovelocity>
+GitHub <https://github.com/pyrovelocity/pyrovelocity>
 ```
 
 # Indices and tables

@@ -11,7 +11,7 @@ In this case, we can only support amd64 Linux systems with a CUDA compatible GPU
 If you are having issues scaling pyrovelocity please do not hesitate to reach out to us.
 :::
 
-The latest [release of pyrovelocity](https://github.com/pinellolab/pyrovelocity/releases)
+The latest [release of pyrovelocity](https://github.com/pyrovelocity/pyrovelocity/releases)
 is [available on PyPI](https://pypi.org/project/pyrovelocity/) and 
 [conda-forge](https://anaconda.org/conda-forge/pyrovelocity).
 The instructions below are intended for users. To setup a development 
@@ -23,11 +23,11 @@ benefit from consulting the [contributing documentation](../about/contributing.q
 If you have any issue with errors being raised during installation or usage
 please check carefully that the version your package manager has installed is equivalent
 to or newer than the one listed in the
-[poetry.lock](https://github.com/pinellolab/pyrovelocity/blob/main/poetry.lock)
+[poetry.lock](https://github.com/pyrovelocity/pyrovelocity/blob/main/poetry.lock)
 file in the repository.
 We aim to support all latest stable versions of third-party dependencies
 by lifting lower bounds on version constraints in the 
-[pyproject.toml](https://github.com/pinellolab/pyrovelocity/blob/main/pyproject.toml) file.
+[pyproject.toml](https://github.com/pyrovelocity/pyrovelocity/blob/main/pyproject.toml) file.
 This means that we generally do not support any older versions of dependencies
 but consider any version more recent than the lower bound to be supported or a bug 
 in pyrovelocity if attempting to use it produces an error.

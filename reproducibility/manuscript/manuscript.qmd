@@ -895,7 +895,7 @@ benchmarking Pyro&thinsp;-Velocity and scVelo's shared (latent) time prediction 
 Python environment. This implementation is available in the
 [Pyro&thinsp;-Velocity GitHub repository][cytotrace].
 
-[cytotrace]: https://github.com/pinellolab/pyrovelocity/blob/main/src/pyrovelocity/analysis/cytotrace.py
+[cytotrace]: https://github.com/pyrovelocity/pyrovelocity/blob/main/src/pyrovelocity/analysis/cytotrace.py
 
 ## Model evaluation and selection {#sec-methods-model-selection}
 
@@ -932,7 +932,7 @@ can be accessed at
 We developed our Pyro&thinsp;-Velocity models with Pyro (version 1.6.0)
 probabilistic programming language and PyTorch (version 1.8.1).
 Pyro&thinsp;-Velocity source code is available at
-<https://github.com/pinellolab/pyrovelocity>. The version of
+<https://github.com/pyrovelocity/pyrovelocity>. The version of
 Pyro&thinsp;-Velocity (v0.1.0) used to generate the results presented in this
 manuscript has been deposited on Zenodo:
 <https://zenodo.org/record/7072876#.Yx-2e-zMLxg>.

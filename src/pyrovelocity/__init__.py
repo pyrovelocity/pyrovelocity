@@ -4,11 +4,11 @@ Pyro-Velocity
 Pyro-Velocity is a python package for probabilistic modeling of RNA velocity.
 
 docs: https://docs.pyrovelocity.net
-source: https://github.com/pinellolab/pyrovelocity
+source: https://github.com/pyrovelocity/pyrovelocity
 PyPI package: https://pypi.org/project/pyrovelocity
 Conda package: https://anaconda.org/conda-forge/pyrovelocity
-discussions: https://github.com/pinellolab/pyrovelocity/discussions
-issues: https://github.com/pinellolab/pyrovelocity/issues
+discussions: https://github.com/pyrovelocity/pyrovelocity/discussions
+issues: https://github.com/pyrovelocity/pyrovelocity/issues
 """
 
 from importlib import metadata

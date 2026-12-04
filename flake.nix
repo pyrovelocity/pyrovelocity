@@ -104,7 +104,7 @@
           }
         );
 
-        gitHubOrg = "pinellolab";
+        gitHubOrg = "pyrovelocity";
         packageName = "pyrovelocity";
         version = builtins.getEnv "VERSION";
         isVersionNonEmpty = builtins.isString version && builtins.stringLength version > 0;

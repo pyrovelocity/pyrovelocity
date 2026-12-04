@@ -7,7 +7,7 @@ This folder contains a [CUE](https://alpha.cuelang.org/docs/) module built with 
 To create an instance using the default values:
 
 ```shell
-timoni -n <your dev namespace> apply pyrovelocitydev oci://ghcr.io/pinellolab/pyrovelocity/devdeploy
+timoni -n <your dev namespace> apply pyrovelocitydev oci://ghcr.io/pyrovelocity/pyrovelocity/devdeploy
 ```
 
 To change the [default configuration](#configuration),
@@ -27,7 +27,7 @@ values: {
 And apply the values with:
 
 ```shell
-timoni -n <your dev namespace> apply pyrovelocitydev oci://ghcr.io/pinellolab/pyrovelocity/devdeploy \
+timoni -n <your dev namespace> apply pyrovelocitydev oci://ghcr.io/pyrovelocity/pyrovelocity/devdeploy \
 --values ./custom-values.cue
 ```
 
@@ -47,7 +47,7 @@ timoni -n <your dev namespace> delete pyrovelocitydev
 | ------------------------------------------------- | --------------------------------------- | ------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
 | `image: tag:`                                     | `string`                                | `<checked out git branch>`           | Container image tag                                                                                                                          |
 | `image: digest:`                                  | `string`                                | `<EMPTY>`                            | Container image digest, takes precedence over `tag` when specified                                                                           |
-| `image: repository:`                              | `string`                                | `ghcr.io/pinellolab/pyrovelocitydev` | Container image repository                                                                                                                   |
+| `image: repository:`                              | `string`                                | `ghcr.io/pyrovelocity/pyrovelocitydev` | Container image repository                                                                                                                   |
 | `image: pullPolicy:`                              | `string`                                | `Always`                             | [Kubernetes image pull policy](https://kubernetes.io/docs/concepts/containers/images/#image-pull-policy)                                     |
 | `nodeSelector: spot:`                             | `string (Bool)`                         | `false`                              | [Scheduling workloads on GKE spot VMs](https://cloud.google.com/kubernetes-engine/docs/concepts/spot-vms#scheduling-workloads)               |
 | `nodeSelector: cloud.google.com/gke-accelerator:` | `string`                                | `""`                                 | [Set GKE accelerator type](https://cloud.google.com/kubernetes-engine/docs/how-to/gpus#multiple_gpus)                                        |

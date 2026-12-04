@@ -16,7 +16,7 @@ RUN dvc stage list \
 LABEL org.opencontainers.image.title="pyrovelocityapp" \
       org.opencontainers.image.authors="pyrovelocity team" \
       org.opencontainers.image.description="This image contains the pyrovelocity web application." \
-      org.opencontainers.image.url="https://github.com/pinellolab/pyrovelocity" \
+      org.opencontainers.image.url="https://github.com/pyrovelocity/pyrovelocity" \
       org.opencontainers.image.licenses="AGPL-3.0-only"
 
 CMD streamlit run app/app.py \

@@ -60,7 +60,7 @@ interlinks:
 
 website:
   title: "Pyro&thinsp;-Velocity"
-  site-url: https://pinellolab.github.io/pyrovelocity
+  site-url: https://pyrovelocity.github.io/pyrovelocity
   description: "A probabilistic framework for multi-modal transcriptomics"
   favicon: _static/logo/favicon.ico
   back-to-top-navigation: false
@@ -71,7 +71,7 @@ website:
     left: ""
     right:
       - icon: github
-        href: https://github.com/pinellolab/pyrovelocity
+        href: https://github.com/pyrovelocity/pyrovelocity
 
   search:
     type: overlay
@@ -81,14 +81,14 @@ website:
     logo: _static/logo.png
     tools:
       - icon: github
-        url: https://github.com/pinellolab/pyrovelocity
+        url: https://github.com/pyrovelocity/pyrovelocity
         # menu:
         #   - text: "Repository"
-        #     url: https://github.com/pinellolab/pyrovelocity
+        #     url: https://github.com/pyrovelocity/pyrovelocity
         #   - text: "Start a discussion"
-        #     url: https://github.com/pinellolab/pyrovelocity/discussions/new/choose
+        #     url: https://github.com/pyrovelocity/pyrovelocity/discussions/new/choose
         #   - text: "Create an issue"
-        #     url: https://github.com/pinellolab/pyrovelocity/issues/new/choose
+        #     url: https://github.com/pyrovelocity/pyrovelocity/issues/new/choose
     left:
       - sidebar:documentation
       - sidebar:tutorials

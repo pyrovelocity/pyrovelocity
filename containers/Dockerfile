@@ -16,5 +16,5 @@ RUN cd pyrovelocity && \
 LABEL org.opencontainers.image.title="pyrovelocity" \
       org.opencontainers.image.authors="pyrovelocity team" \
       org.opencontainers.image.description="This image contains the pyrovelocity library." \
-      org.opencontainers.image.url="https://github.com/pinellolab/pyrovelocity" \
+      org.opencontainers.image.url="https://github.com/pyrovelocity/pyrovelocity" \
       org.opencontainers.image.licenses="AGPL-3.0-only"
